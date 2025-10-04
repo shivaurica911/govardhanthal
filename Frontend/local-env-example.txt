@@ -1,0 +1,5 @@
+# Copy this to .env.local file in Frontend directory for local development
+
+# Local Development Environment Variables
+VITE_API_BASE_URL=https://www.govardhanthal.com/api
+VITE_NODE_ENV=development
